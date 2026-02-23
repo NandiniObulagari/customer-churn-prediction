@@ -1,0 +1,25 @@
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.pth
+*.pkl
+*.h5
+
+# Numpy
+*.npy
+
+# Output files
+*.png
+*.txt
+*.csv
+
+# Except main dataset if small (optional)
+!customer_churn_dataset.csv
+
+# OS
+.DS_Store
